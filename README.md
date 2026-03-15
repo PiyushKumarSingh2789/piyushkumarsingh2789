@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi 👋 I'm Piyush Kumar Singh
 
-<!--
-**PiyushKumarSingh2789/piyushkumarsingh2789** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech AI/ML Student  
+💻 Python Developer  
+🤖 Building AI Projects & Virtual Assistants  
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Data Structures & Algorithms
+- Machine Learning (Learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- DSA Practice
+- AI Projects
+- Building Smart Virtual Assistants
+
+## Goals
+🚀 Get into top tech companies
